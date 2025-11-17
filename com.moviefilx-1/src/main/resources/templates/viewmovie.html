@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+
+<h2>All movies</h2>
+ <table border="1">
+<thead>
+  <tr>
+      <th>id</th>
+      <th>Name</th>
+      <th>Link</th>
+      <th>Genre</th>
+      <th>Cast</th>
+      <th>Director</th>
+   </tr>
+  </thead>
+  <tbody>
+  <tr th:each="movie : ${movie}">
+  <td th:text="${movie.id}"></td>
+  <td th:text="${movie.movieName}"></td>
+  <td th:utext="${movie.movieLink}"></td>
+  <td th:text="${movie.movieGenre}"></td>
+  <td th:text="${movie.movieCast}"></td>
+  <td th:text="${movie.movieDirector}"></td>
+  </tr>
+  </tbody>
+  </table>
+
+</body>
+</html>
